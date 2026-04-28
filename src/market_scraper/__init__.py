@@ -1,0 +1,2 @@
+"""Didactic market scraping pipeline."""
+

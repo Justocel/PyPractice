@@ -1,0 +1,25 @@
+# Entorno
+.env
+.venv/
+venv/
+# Python cache/compilados
+__pycache__/
+*.py[cod]
+*$py.class
+# Build / packaging
+build/
+dist/
+*.egg-info/
+# Test/cache tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# IDE/editor
+.vscode/
+.idea/
+# Logs
+*.log
+# Archivos generados del proyecto (ajusta según necesites)
+outputs/*.csv
